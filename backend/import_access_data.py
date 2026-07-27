@@ -3,10 +3,15 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 
-from app import app
-from assessment_service import calculate_score_and_rating
-from extensions import db
-from models import Assessment, Employee
+from success_profile import create_app
+from success_profile.extensions import db
+from success_profile.models import Assessment, Employee
+from success_profile.services import (
+    calculate_score_and_rating,
+)
+
+
+app = create_app()
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
