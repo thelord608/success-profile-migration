@@ -1,0 +1,1 @@
+"""Success Profile Flask application package."""
